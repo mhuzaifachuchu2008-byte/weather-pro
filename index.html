@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WeatherPro Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-cloud-sun"></i>
+WeatherPro
+</h1>
+
+<div class="theme-toggle">
+<i class="fa-solid fa-moon"></i>
+</div>
+
+</header>
+
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Search city...">
+
+<button id="searchBtn">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+</div>
+
+<div class="error-message" id="error"></div>
+
+<section class="main-card">
+
+<div class="weather-icon">
+ <img id="weatherIcon" src="" alt="Weather icon">
+</div>
+
+<h2 id="city">Karachi</h2>
+
+<h1 id="temp">29°C</h1>
+
+<p id="description">Sunny</p>
+
+</section>
+
+<section class="stats">
+
+<div class="card">
+<i class="fa-solid fa-droplet"></i>
+<h3 id="humidity">65%</h3>
+<span>Humidity</span>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-wind"></i>
+<h3 id="wind">12 km/h</h3>
+<span>Wind</span>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-gauge-high"></i>
+<h3 id="pressure">1012</h3>
+<span>Pressure</span>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-eye"></i>
+<h3 id="visibility">10 km</h3>
+<span>Visibility</span>
+</div>
+
+</section>
+
+<section class="forecast">
+
+<h2>7 Day Forecast</h2>
+
+<div class="forecast-container">
+
+<div class="forecast-card">
+<p>Mon</p>
+☀️
+<h3>30°</h3>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
